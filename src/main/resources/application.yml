@@ -1,0 +1,11 @@
+server:
+  port: 8081
+spring:
+  application:
+          name: FoodWebSite
+
+  web:
+    resources:
+      add-mappings: true
+      static-locations: classpath:/static/,classpath:/public/
+      cache:

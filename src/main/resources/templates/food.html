@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bobati - Premium Bubble Tea</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<nav class="navbar">
+  <div class="container">
+    <div class="nav-wrapper">
+      <div class="logo">🧋 Bobati</div>
+      <button class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="#order" class="btn-order">Order Now</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <h1 class="hero-title">Sip the <span class="highlight">Happiness</span></h1>
+      <p class="hero-subtitle">Premium bubble tea crafted with love, fresh ingredients, and endless possibilities</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#about" class="btn btn-secondary">Learn More</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="boba-cup">
+        <div class="cup-body"></div>
+        <div class="cup-lid"></div>
+        <div class="straw"></div>
+        <div class="bubbles">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="container">
+    <h2 class="section-title">Our Popular Drinks</h2>
+    <p class="section-subtitle">Handcrafted with premium ingredients</p>
+
+    <div class="menu-grid">
+      <div class="menu-card" data-flavor="classic">
+        <div class="card-icon">🥤</div>
+        <h3>Classic Milk Tea</h3>
+        <p>Smooth black tea with creamy milk and chewy tapioca pearls</p>
+        <div class="price">$4.99</div>
+        <button class="btn-add-cart">Add to Cart</button>
+      </div>
+
+      <div class="menu-card" data-flavor="taro">
+        <div class="card-icon">💜</div>
+        <h3>Taro Delight</h3>
+        <p>Creamy taro blended with milk and topped with boba pearls</p>
+        <div class="price">$5.49</div>
+        <button class="btn-add-cart">Add to Cart</button>
+      </div>
+
+      <div class="menu-card" data-flavor="matcha">
+        <div class="card-icon">🍵</div>
+        <h3>Matcha Fusion</h3>
+        <p>Premium Japanese matcha with fresh milk and honey boba</p>
+        <div class="price">$5.99</div>
+        <button class="btn-add-cart">Add to Cart</button>
+      </div>
+
+      <div class="menu-card" data-flavor="strawberry">
+        <div class="card-icon">🍓</div>
+        <h3>Strawberry Bliss</h3>
+        <p>Fresh strawberries blended with creamy milk tea</p>
+        <div class="price">$5.49</div>
+        <button class="btn-add-cart">Add to Cart</button>
+      </div>
+
+      <div class="menu-card" data-flavor="mango">
+        <div class="card-icon">🥭</div>
+        <h3>Mango Paradise</h3>
+        <p>Tropical mango smoothie with coconut jelly</p>
+        <div class="price">$5.99</div>
+        <button class="btn-add-cart">Add to Cart</button>
+      </div>
+
+      <div class="menu-card" data-flavor="brown-sugar">
+        <div class="card-icon">🍯</div>
+        <h3>Brown Sugar Pearl</h3>
+        <p>Signature brown sugar syrup with fresh milk and pearls</p>
+        <div class="price">$6.49</div>
+        <button class="btn-add-cart">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-content">
+      <div class="about-text">
+        <h2 class="section-title">Why Choose Bobati?</h2>
+        <div class="features">
+          <div class="feature-item">
+            <div class="feature-icon">🌿</div>
+            <h3>Fresh Ingredients</h3>
+            <p>We use only the freshest, premium quality ingredients sourced daily</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">👨‍🍳</div>
+            <h3>Crafted with Care</h3>
+            <p>Each drink is carefully prepared by our skilled tea artisans</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🎨</div>
+            <h3>Customizable</h3>
+            <p>Adjust sweetness, ice level, and toppings to your preference</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <h2 class="section-title">Get in Touch</h2>
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <div class="info-item">
+          <h3>📍 Location</h3>
+          <p>123 Boba Street, Tea City, TC 12345</p>
+        </div>
+        <div class="info-item">
+          <h3>📞 Phone</h3>
+          <p>(555) 123-4567</p>
+        </div>
+        <div class="info-item">
+          <h3>⏰ Hours</h3>
+          <p>Mon-Sun: 10:00 AM - 10:00 PM</p>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p>&copy; 2025 Bobati. All rights reserved. Made with 💜 and 🧋</p>
+    <div class="social-links">
+      <a href="#" aria-label="Facebook">FB</a>
+      <a href="#" aria-label="Instagram">IG</a>
+      <a href="#" aria-label="Twitter">TW</a>
+    </div>
+  </div>
+</footer>
+
+<script src="./js/bobati.js"></script>
+</body>
+</html>
